@@ -16,16 +16,16 @@
 ## <ins>Val Thoiry</ins>
 
 * 🪦 **Casanova** - permanently closed 💔
-* 👌👌 **Seazen Buffet** - closes at 22:30, open every day, decent all-you-can-eat (~35€ dinner + large beer). Huge selection (sushi, cheese, fried food, pasta, grill) plus a moderate choice of vegetables, desserts, and pizza. Overall quality is solid, though nothing really stands out. Book ahead because it’s always packed.
+* 👌👌 **Seazen Buffet** - closes at 22:30, open every day, decent all-you-can-eat (~35€ dinner + large beer). Huge selection (sushi, cheese, fried food, pasta, grill) plus a moderate choice of vegetables, desserts, and pizza. Overall quality is solid, though nothing really stands out. Book ahead because it’s always packed. (l.v. 05/26)
 * 👌 **Andiamo** - closes at 21:50, open every day, italian/pizza (~20€). If your group is larger than 6 you must book in advance or they may turn you away even when the restaurant is empty. Quite expensive for the food quality (portion sizes are fine). It gets cold inside. Nutella pizza dessert works well for sharing among 8 people.
 
 ## <ins>Saint-Genis-Pouilly</ins>
 
 * 👌👌 **ÔBrasseur** - kitchen closes at 22:00 (drinks until 1am), open every day (Google says closed on SUN), pub. Extremely crowded, desserts are huge portions (the Mont Blanc has a lot of whipped cream)
-* 👌👌 **La Sicilia** - closes 14:30 / 21:30, closed SUN (lunch) and MON (day), pizza/south italian fried food. One 24cm pizza is easily enough for 2 people, good fried starters, very limited seating so call ahead to book, they speak Italian
-* 👌👌 **Meat'in Steakhouse** - closes at 22:30, closed MON, beef (20-30€). Halal (no beer served), burgers are a good size, meat not tested yet
-* 👌👌 **Bambo** - closes 22:00 / 23:00, closed MON, à la carte wok. Mains around 15€ (good portion sizes. Recommended: boeuf loc lac, Mongolian beef), rolls 8€, 3 gyoza 5€. So far I always left full but not ideal if you are absolutely starving
-* 👌👌 **Mahana Poke** - closes 14:30 / 22:00, open every day, poké (13-16€). Medium poke size is enough
+* 👌👌 **La Sicilia** - closes 14:30 / 21:30, closed SUN (lunch) and MON (day), pizza/south italian fried food. One 24cm pizza is easily enough for 2 people, good fried starters, very limited seating so call ahead to book, they speak Italian (l.v. 05/26)
+* 👌👌 **Meat'in Steakhouse** - closes at 22:30, closed MON, beef (20-30€). Halal (no beer served), burgers are a good size, meat not tested yet (l.v. 05/26)
+* 👌👌 **Bambo** - closes 22:00 / 23:00, closed MON, à la carte wok. Mains around 15€ (good portion sizes. Recommended: boeuf loc lac, Mongolian beef), rolls 8€, 3 gyoza 5€. So far I always left full but not ideal if you are absolutely starving (l.v. 05/26)
+* 👌👌 **Mahana Poke** - closes 14:30 / 22:00, open every day, poké (13-16€). Medium poke size is enough (l.v. 05/26)
 * 👌 **Charly's** - closes 1am, closed MON, drinks only, no food
 * 🙄 **Bois Joly** - dinner hours 19:00-21:00, closed FRI and SUN, fondue chalet. Expensive, they rip you off with the starters
 * ❓ **Bella Ciao** - closed SUN, recommended by Chiara Alice and Martina. Few places, reservation recommended, if you book a table in Italian, they will find you a spot. 
@@ -33,17 +33,17 @@
 
 ## <ins>Ferney-Voltaire</ins>
 
-* 👌👌 **L'Azzurra** - closes at 22:00, open every day, pizza/italian. They speak Italian, large place but still worth booking ahead
-* 👌👌 **China Thai** - closes at 22:00, closed MON, thai/wok (~35€). Meat dishes often come with bell peppers, the 15€ pad thai is enough for dinner, slightly expensive overall
+* 👌👌 **L'Azzurra** - closes at 22:00, open every day, pizza/italian. They speak Italian, large place but still worth booking ahead (l.v. 05/26)
+* 👌👌 **China Thai** - closes at 22:00, closed MON, thai/wok (~35€). Meat dishes often come with bell peppers, the 15€ pad thai is enough for dinner, slightly expensive overall (l.v. 11/25)
 * 👌 **Buffalo Grill** - closes at 22:30, open every day, meat/burgers. Steak quality has gone down, burgers are still good though
-* 👌 **Los Gringos** - closes at 01:00, closed THU, mexican (10-15€). Generous portions (house chili, chili with potatoes, chili wrap), chili itself is not spicy at all, but the dishes marked spicy actually are
+* 👌 **Los Gringos** - closes at 01:00, closed THU, mexican (10-15€). Generous portions (house chili, chili with potatoes, chili wrap), chili itself is not spicy at all, but the dishes marked spicy actually are (l.v. 11/25)
 * ❓ **Cafe du Soleil** - right in front of L'Azzurra, vaguely remember someone recommending it
 
 ## <ins>Champs-Fréchets</ins> (LHCb)
 
-* 👌👌👌 **Chez Mamy** - closes at 22:30, closed SUN, Thai/Chinese à la carte (~20€). Generous portions (pad thai, noodles with crevettes). Many dishes come with lots of bell peppers, ask to remove them if needed
-* 👌👌 **Boulangerie Marie Blachère** - closes at 20:30, closed SUN, bakery with 40cm filled baguettes + drink (8€). Also does pizza by the slice (approved by our Neapolitan student) and breakfast pastries
-* 👌👌 **Champs Fréchets Kebab** - closes at 23:00, closed SUN and MON, kebab pita/sandwich 14 CHF (single size, roughly equivalent to a large Italian one, definitely filling), canned drinks 4 CHF
+* 👌👌👌 **Chez Mamy** - closes at 22:30, closed SUN, Thai/Chinese à la carte (~20€). Generous portions (pad thai, noodles with crevettes). Many dishes come with lots of bell peppers, ask to remove them if needed (l.v. 12/26)
+* 👌👌 **Boulangerie Marie Blachère** - closes at 20:30, closed SUN, bakery with 40cm filled baguettes + drink (8€). Also does pizza by the slice (approved by our Neapolitan student) and breakfast pastries (l.v. 11/26)
+* 👌👌 **Champs Fréchets Kebab** - closes at 23:00, closed SUN and MON, kebab pita/sandwich 14 CHF (single size, roughly equivalent to a large Italian one, definitely filling), canned drinks 4 CHF, (l.v. 07/26)
 * 👌👌 **Cafe de Mategnin** - closes at 23:30, closed SUN and MON, simple fondue + potatoes + beer around 40 CHF. Beware that the "flan caramel" is not actual flan but more like a pudding. BOOK AHEAD at least 1 day!!
 * ❓ **Les Saveurs Abidjanaises** - african reastaurant, closed MON, less then 30EUR. Generous portions (recommended by Chiara Alice) 
 
@@ -68,8 +68,9 @@
 
 ### Cornavin
 
-* 👌👌👌 **Il Centro di Napoli** - closes at 22:30, closed SUN, excellent Neapolitan pizza (soft dough, quality ingredients), specialty is the "pizza al padellino", pizza ~25 CHF, total bill around 40 CHF, 5 min walk from the station
+* 👌👌👌 **Il Centro di Napoli** - closes at 22:30, closed SUN, excellent Neapolitan pizza (soft dough, quality ingredients), specialty is the "pizza al padellino", pizza ~25 CHF, total bill around 40 CHF, 5 min walk from the station (l.v. 05/26)
 * 👌👌 **Bains des Pâquis** - closes at 20:30, open every day, fondue (~30 CHF). 20 min walk from the station
+* 👌👌 **Umamido Ramen Pâquis** - close at 21:30/22, open every day, ramen + beer ~30 CHF (l.v. 12/26)
 
 ### ??
 
