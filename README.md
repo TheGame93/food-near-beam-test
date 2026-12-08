@@ -83,4 +83,15 @@
 
 ## <ins>Florimont</ins>
 
-* ❓ **Refuge de Florimont** - located in the mountains behind Gex, 30' by car from Prevessin CERN Site. raclette, fondue, or good meat in a mountain chalet. 
+* ❓ **Refuge de Florimont** - located in the mountains behind Gex, 30' by car from Prevessin CERN Site. raclette, fondue, or good meat in a mountain chalet.
+
+---
+
+# Submission template
+
+A new suggestion can be submitted to the list using the following template:
+
+```markdonw
+## where
+* ❓ **Name** - useful info on food, time, price (recommended by ...)
+```
