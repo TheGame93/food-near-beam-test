@@ -27,7 +27,7 @@ Know a good place near a beam-test site? Helping us is very easy.
 
 ### Option 1: Open an issue
 
-[Suggest a place or a new site clicking this link!](https://github.com/TheGame93/food-near-beam-test/issues/new). Tell us where it is and what you know about it. Opening hours, prices, and first-hand tips are especially useful. Missing details are fine.
+[Suggest a change, a place or a new beam test site clicking this link!](https://github.com/TheGame93/food-near-beam-test/issues/new). Tell us where it is and what you know about it. Opening hours, prices, and first-hand tips are especially useful. Missing details are fine.
 
 ### Option 2: Send a pull request
 
