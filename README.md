@@ -1,13 +1,18 @@
 # Food near beam tests
 
+> 🌐 **[Open the food guide website](https://thegame93.github.io/food-near-beam-test/)**
+
 A pocket-sized food survival guide for beam test trips.
 
-[![CERN guide](https://img.shields.io/badge/guide-CERN-0053A0?style=flat-square)](CERN.md) [![PSI guide](https://img.shields.io/badge/guide-PSI-E97035?style=flat-square)](PSI.md)
+[![CERN: 39 places](https://img.shields.io/badge/CERN-39%20places-2E7D32?style=flat-square)](CERN.md) [![PSI: 12 places](https://img.shields.io/badge/PSI-12%20places-2E7D32?style=flat-square)](PSI.md) [![LNF: 0 places](https://img.shields.io/badge/LNF-0%20places-C62828?style=flat-square)](LNF.md)
+
+Badge counts include places to try (❓) and exclude permanently closed places (🪦). Green means more than 10 places, yellow means 5 to 10, and red means fewer than 5.
 
 **Find food near:**
 
 * [CERN and surrounding areas](CERN.md)
 * [PSI and surrounding areas](PSI.md)
+* [LNF](LNF.md) (coming soon)
 
 ## Legend
 
