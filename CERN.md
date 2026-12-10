@@ -1,9 +1,19 @@
-# Poivrons survival sentences
-## French
-> Ce plat contient-il des poivrons ?
-> Peut-on supprimer les poivrons de ce plat ?
+# CERN and surrounding areas
 
-# Legend
+**Areas**
+
+* [Val Thoiry](#val-thoiry)
+* [Saint-Genis-Pouilly](#saint-genis-pouilly)
+* [Ferney-Voltaire](#ferney-voltaire)
+* [Champs-Fréchets (LHCb)](#champs-fréchets-lhcb)
+* [Gex - Point 5](#gex---point-5)
+* [Gex](#gex)
+* [Meyrin](#meyrin)
+* [Genève](#genève)
+* [Florimont](#florimont)
+
+## Legend
+
 * 🙄 = disappointing / not worth returning to
 * 👌 = acceptable for survival
 * 👌👌 = good
@@ -12,13 +22,13 @@
 
 ---
 
-## <ins>Val Thoiry</ins>
+## Val Thoiry
 
 * 🪦 **Casanova** - permanently closed 💔
 * 👌👌 **Seazen Buffet** - closes at 22:30, open every day, decent all-you-can-eat (~35€ dinner + large beer). Huge selection (sushi, cheese, fried food, pasta, grill) plus a moderate choice of vegetables, desserts, and pizza. Overall quality is solid, though nothing really stands out. Book ahead because it’s always packed. (l.v. 05/26)
 * 👌 **Andiamo** - closes at 21:50, open every day, italian/pizza (~20€). If your group is larger than 6 you must book in advance or they may turn you away even when the restaurant is empty. Quite expensive for the food quality (portion sizes are fine). It gets cold inside. Nutella pizza dessert works well for sharing among 8 people.
 
-## <ins>Saint-Genis-Pouilly</ins>
+## Saint-Genis-Pouilly
 
 * 👌👌 **ÔBrasseur** - kitchen closes at 22:00 (drinks until 1am), open every day (Google says closed on SUN), pub. Extremely crowded, desserts are huge portions (the Mont Blanc has a lot of whipped cream)
 * 👌👌 **La Sicilia** - closes 14:30 / 21:30, closed SUN (lunch) and MON (day), pizza/south italian fried food. One 24cm pizza is easily enough for 2 people, good fried starters, very limited seating so call ahead to book, they speak Italian (l.v. 05/26)
@@ -30,7 +40,7 @@
 * ❓ **Bella Ciao** - closed SUN, recommended by Chiara Alice and Martina. Few places, reservation recommended, if you book a table in Italian, they will find you a spot. 
 * ❓ **O Churrasco (Tio Manuel)** - the Portuguese place, just order picanha and you’re set.
 
-## <ins>Ferney-Voltaire</ins>
+## Ferney-Voltaire
 
 * 👌👌 **L'Azzurra** - closes at 22:00, open every day, pizza/italian. They speak Italian, large place but still worth booking ahead (l.v. 05/26)
 * 👌👌 **China Thai** - closes at 22:00, closed MON, thai/wok (~35€). Meat dishes often come with bell peppers, the 15€ pad thai is enough for dinner, slightly expensive overall (l.v. 11/25)
@@ -38,7 +48,7 @@
 * 👌 **Los Gringos** - closes at 01:00, closed THU, mexican (10-15€). Generous portions (house chili, chili with potatoes, chili wrap), chili itself is not spicy at all, but the dishes marked spicy actually are (l.v. 11/25)
 * ❓ **Cafe du Soleil** - right in front of L'Azzurra, vaguely remember someone recommending it
 
-## <ins>Champs-Fréchets</ins> (LHCb)
+## Champs-Fréchets (LHCb)
 
 * 👌👌👌 **Chez Mamy** - closes at 22:30, closed SUN, Thai/Chinese à la carte (~20€). Generous portions (pad thai, noodles with crevettes). Many dishes come with lots of bell peppers, ask to remove them if needed (l.v. 12/26)
 * 👌👌 **Boulangerie Marie Blachère** - closes at 20:30, closed SUN, bakery with 40cm filled baguettes + drink (8€). Also does pizza by the slice (approved by our Neapolitan student) and breakfast pastries (l.v. 11/26)
@@ -46,24 +56,24 @@
 * 👌👌 **Cafe de Mategnin** - closes at 23:30, closed SUN and MON, simple fondue + potatoes + beer around 40 CHF. Beware that the "flan caramel" is not actual flan but more like a pudding. BOOK AHEAD at least 1 day!!
 * ❓ **Les Saveurs Abidjanaises** - african reastaurant, closed MON, less then 30EUR. Generous portions (recommended by Chiara Alice) 
 
-## <ins>Gex - Point 5</ins>
+## Gex - Point 5
 
 * ❓ **L'incontro** - closes at 22:00, closed SUN and MON (good pizzeria recommended by Chiara Alice)
 
-## <ins>Gex</ins>
+## Gex
 
 * ❓ **Il Vesuvio** - closes at 22:30, closed WED (recommended by Mario Antonelli, Marco Mancini, estimate 30€ pizza+beer)
 * ❓ **Pizzeria ToF** - closes at 22:00, closed SUN and MON (or something like that)
 * ❓ **the kebab place in front of the social housing blocks** - Mario Antonelli recommendation
 
-## <ins>Meyrin</ins>
+## Meyrin
 
 * 👌 **Meyrinoise** - closes at 23:00, closed SUN (Vivaldi’s pizzeria)
 * ❓ **Cafe de la Place** - closes at 23:00, closed MON (similar prices to Meyrinoise, right across from it, recommended by Pasquale)
 
 ---
 
-## <ins>Genève</ins>
+## Genève
 
 ### Cornavin
 
@@ -80,6 +90,16 @@
 
 ---
 
-## <ins>Florimont</ins>
+## Florimont
 
 * ❓ **Refuge de Florimont** - located in the mountains behind Gex, 30' by car from Prevessin CERN Site. raclette, fondue, or good meat in a mountain chalet.
+
+---
+
+## Poivrons survival sentences
+
+### French
+
+> Ce plat contient-il des poivrons ?
+>
+> Peut-on supprimer les poivrons de ce plat ?
