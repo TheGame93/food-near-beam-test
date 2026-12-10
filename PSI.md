@@ -36,5 +36,5 @@
 ### German
 
 > Enthält dieses Gericht Peperoni?
->
+> 
 > Könnten Sie die Peperoni weglassen?

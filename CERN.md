@@ -101,5 +101,5 @@
 ### French
 
 > Ce plat contient-il des poivrons ?
->
+> 
 > Peut-on supprimer les poivrons de ce plat ?
