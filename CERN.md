@@ -92,7 +92,7 @@
 
 ## Florimont
 
-* 🔍 **Refuge de Florimont** - located in the mountains behind Gex, 30' by car from Prevessin CERN Site. raclette, fondue, or good meat in a mountain chalet.
+* 🔍 **Refuge de Florimont** - closes at 13:45 and 22:00, closed MON TUE and WED lunch-time, located in the mountains behind Gex, 30' by car from Prevessin CERN Site. raclette, fondue, or good meat in a mountain chalet, ~30-40 CHF for a lot of food, reserve in advance for dinner (l.v. 12/26)
 
 ---
 
