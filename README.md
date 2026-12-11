@@ -62,9 +62,9 @@ A new suggestion can be submitted to the list using the following template:
 ```markdown
 ## City
 ### neighbourhood / area / district
-* 🔍 **Name** - closes at XX:XX, closed SUN MON / open every day, price  (l.v. 12/26) (recommended by ...)
+* 🔍 **Name** - ([📍 Map](https://maps.app.goo.gl/REPLACE_ME)) - closes at XX:XX, closed SUN MON / open every day, price  (l.v. 12/26) (recommended by ...)
 ```
-where `l.v.` means "last visited".
+Replace the dummy URL with the place's Google Maps share link. `l.v.` means "last visited".
 
 ---
 
