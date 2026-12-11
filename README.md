@@ -6,7 +6,7 @@ A pocket-sized food survival guide for beam test trips.
 
 [![CERN: 39 places](https://img.shields.io/badge/CERN-39%20places-2E7D32?style=flat-square)](CERN.md) [![PSI: 12 places](https://img.shields.io/badge/PSI-12%20places-2E7D32?style=flat-square)](PSI.md) [![LNF: 0 places](https://img.shields.io/badge/LNF-0%20places-C62828?style=flat-square)](LNF.md)
 
-Badge counts include places to try (❓) and exclude permanently closed places (🪦). Green means more than 10 places, yellow means 5 to 10, and red means fewer than 5.
+Badge counts include places to try (🔍) and exclude permanently closed places (🪦). Green means more than 10 places, yellow means 5 to 10, and red means fewer than 5.
 
 **Find food near:**
 
@@ -16,11 +16,11 @@ Badge counts include places to try (❓) and exclude permanently closed places (
 
 ## Legend
 
-* 🙄 = disappointing / not worth returning to
-* 👌 = acceptable for survival
-* 👌👌 = good
 * 👌👌👌 = worth going out of your way for
-* ❓ = to try
+* 👌👌 = good
+* 👌 = acceptable for survival
+* 🔻 = not for me / would not return
+* 🔍 = to try
 
 This is a **logarithmic scale**. Ideally the guide should be filled with `👌👌` items: we are not evaluating shades of restaurants, we are evaluating utility during a work trip.
 
@@ -62,7 +62,7 @@ A new suggestion can be submitted to the list using the following template:
 ```markdown
 ## City
 ### neighbourhood / area / district
-* ❓ **Name** - closes at XX:XX, closed SUN MON / open every day, price  (l.v. 12/26) (recommended by ...)
+* 🔍 **Name** - closes at XX:XX, closed SUN MON / open every day, price  (l.v. 12/26) (recommended by ...)
 ```
 where `l.v.` means "last visited".
 

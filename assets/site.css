@@ -147,16 +147,22 @@ h1, h2, h3 {
 
 .rating-key {
   display: grid;
-  gap: 16px;
   max-width: 730px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
 }
 
 .rating-row {
   display: grid;
-  gap: 12px;
   margin: 0;
   padding: 0;
   list-style: none;
+}
+
+.rating-row + .rating-row {
+  border-top: 1px solid var(--line);
 }
 
 .rating-row-good {
@@ -164,18 +170,28 @@ h1, h2, h3 {
 }
 
 .rating-row-other {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
 .rating-row li {
   display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 0 8px;
+  min-height: 88px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 10px 8px;
+  text-align: center;
+}
+
+.rating-row li + li {
+  border-left: 1px solid var(--line);
 }
 
 .rating-symbol {
   display: inline-block;
+  font-size: 1.4rem;
+  line-height: 1.2;
   white-space: nowrap;
 }
 
@@ -304,7 +320,6 @@ h1, h2, h3 {
   }
 
   .rating-row {
-    gap: 8px;
     font-size: 0.9rem;
   }
 
