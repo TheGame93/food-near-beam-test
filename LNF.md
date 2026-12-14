@@ -17,4 +17,4 @@
 
 ## Rocca di Papa
 
-* 👌👌 **Vecchia Stazione** - ([📍 Map](https://maps.app.goo.gl/YTvHjp4yDBVwEqBf8)) - launch 12:00-14:30 every day, dinner 19.30-22.30 (no dinner on WED), tipical roman cusine, ~20€, (l.v. 12/25)
+* 👌👌 **Vecchia Stazione** - ([📍 Map](https://maps.app.goo.gl/YTvHjp4yDBVwEqBf8)) - lunch 12:00-14:30 every day, dinner 19.30-22.30 (no dinner on WED), tipical roman cusine, ~20€, (l.v. 12/25)
